@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npx --yes create-next-app@14 . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --use-npm)",
+      "Bash(npx --yes create-next-app@14 _scaffold --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --use-npm)",
+      "Bash(npx --yes create-next-app@14 saghar-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --use-npm)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const p=require\\('./package.json'\\);console.log\\('prisma',p.devDependencies.prisma,'client',p.dependencies['@prisma/client'],'lucide',p.dependencies['lucide-react'],'zod',p.dependencies.zod\\)\")",
+      "Bash(node -e \"console.log\\('lucide installed:', require\\('lucide-react/package.json'\\).version\\)\")",
+      "Bash(node -e \"const L=require\\('lucide-react'\\); ['ShoppingCart','Menu','Search','X','Plus','Minus','Trash2','Star','Check','Leaf','Phone','Mail','MapPin','Clock','Facebook','Instagram','MessageCircle','ChevronRight','ChevronDown','Loader2','ShoppingBag','Eye','Edit','Filter','ArrowRight','ArrowLeft','LayoutDashboard','Package','LogOut','User','Heart','Truck','ShieldCheck'].forEach\\(n=>{ if\\(!L[n]\\) console.log\\('MISSING:',n\\)}\\); console.log\\('icon check done'\\)\")",
+      "Bash(npx prisma *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/shop)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/admin/login)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/admin)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:3000/api/products?featured=true\")",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(pkill -f \"next-server\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" \"http://localhost:3000/api/products?featured=true\")",
+      "Bash(curl -s \"http://localhost:3000/api/products?featured=true\")",
+      "Bash(pkill -9 -f \"next\")",
+      "Bash(lsof -i:3000)",
+      "Bash(rm -f /tmp/devboot.log)",
+      "Bash(nohup npm run dev)",
+      "Bash(echo \"pid=$!\")",
+      "Bash(sleep 1)",
+      "Bash(lsof -ti:3000)",
+      "Bash(mkdir -p \"\\(dashboard\\)\")",
+      "Bash(mv page.tsx \"\\(dashboard\\)/page.tsx\")",
+      "Bash(mv account *)",
+      "Bash(mv orders *)",
+      "Bash(mv products *)",
+      "Bash(PORT=3100 npm run dev)",
+      "Bash(grep -E \"^[┌├└].*\\(/$|/shop|/product|/_not-found\\)\")"
+    ]
+  }
+}
